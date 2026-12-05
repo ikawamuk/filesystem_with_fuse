@@ -1,0 +1,19 @@
+{
+    "name": "myfs",
+    "image": "mcr.microsoft.com/devcontainers/rust:1-bookworm",
+    "runArgs": [
+        "--cap-add=SYS_ADMIN",
+        "--device=/dev/fuse"
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "rust-lang.rust-analyzer",
+                "vadimcn.vscode-lldb",
+                "tamasfe.even-better-toml"
+            ]
+        }
+    },
+    "remoteUser": "root",
+    "updateRemoteUserUID": false
+}

@@ -1,1 +1,6 @@
-/target
+*
+!**/
+!*.c
+!.devcontainer/*.json
+!Makefile
+!README.md
